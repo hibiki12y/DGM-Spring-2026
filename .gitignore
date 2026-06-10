@@ -1,0 +1,4 @@
+weights/
+*.pkl
+regenerated/
+__pycache__/
